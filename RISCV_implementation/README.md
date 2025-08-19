@@ -14,7 +14,8 @@
 4. Connect the your hardware via WHCLink-E
 5. Download into your hardware
 6. Launch 
-
+### Structure
+-All code is written in user/main and 2 .h helpful files are added, it's better to use the logic of scrolling functions and then slightly modify to use in your project
 
 ## Contributors
 - *A. Tong* - drivers 
